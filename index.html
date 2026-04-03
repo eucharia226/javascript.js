@@ -1,0 +1,72 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <title>Budget App</title>
+    <link rel="stylesheet" href="style.css" />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css"
+      integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw=="
+      crossorigin="anonymous"
+      referrerpolicy="no-referrer"
+    />
+  </head>
+
+  <body>
+    <div class="container">
+      <div class="left">
+        <h2>BUDGET APP</h2>
+
+        <div class="box">
+          <p>Please Enter Your Budget</p>
+          <input type="number" id="budgetInput" />
+          <br /><br />
+          <button onclick="setBudget()" id="button">Add Budget</button>
+        </div>
+
+        <div class="box red">
+          <p>Enter Your Expense</p>
+          <input type="text" id="titleInput" />
+
+          <p>Please Enter Your Expense Amount</p>
+          <input type="number" id="amountInput" />
+          <br /><br />
+
+          <button onclick="addExpense()">Add Expense</button>
+        </div>
+      </div>
+
+      <div class="right">
+        <div class="summary">
+          <div>
+            <p>BUDGET</p>
+            <i class="fa-solid fa-cash-register"></i>
+            <h3 id="budget" class="green">₦0</h3>
+          </div>
+
+          <div>
+            <p>EXPENSES</p>
+            <i class="fa-solid fa-wallet"></i>
+            <h3 id="expenses" class="red-text">₦0</h3>
+          </div>
+
+          <div>
+            <p>BALANCE</p>
+            <i class="fa-solid fa-dollar-sign"></i>
+            <h3 id="balance">₦0</h3>
+          </div>
+        </div>
+
+        <div class="table-header">
+          <span>Expense Title</span>
+          <span>Expense Value</span>
+        </div>
+
+        <ul id="list"></ul>
+      </div>
+    </div>
+
+    <script src="script.js"></script>
+  </body>
+</html>

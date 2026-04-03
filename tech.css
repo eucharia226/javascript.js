@@ -1,0 +1,37 @@
+* {
+  padding: 0;
+  margin: 0;
+  box-sizing: border-box;
+  overflow-x: hidden;
+}
+body {
+  background-color: rgb(25, 75, 52);
+}
+#product {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  background-color: rgb(25, 75, 52);
+  gap: 3rem 2rem;
+  /* padding: 3rem; */
+  width: 40%;
+  margin: auto;
+}
+.product img {
+  width: 30%;
+  height: 50%;
+  /* object-fit: cover; */
+  margin: auto;
+  display: block;
+}
+.product {
+  background-color: rgb(161, 37, 80);
+  border-radius: 0.6rem;
+  /* overflow: hidden; */
+}
+
+.product img :hover {
+  width: 35%;
+}
+.product > div h3 :hover {
+  color: blue;
+}
